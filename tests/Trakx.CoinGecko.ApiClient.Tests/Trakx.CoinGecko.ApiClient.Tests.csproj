@@ -28,7 +28,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="Trakx.Common.Testing.Documentation" Version="2.2.2" />
+    <PackageReference Include="Trakx.Common.Testing.Documentation" Version="2.2.3" />
   </ItemGroup>
 
   <ItemGroup>
