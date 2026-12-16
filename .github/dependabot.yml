@@ -17,7 +17,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
     groups:
       github-actions: # group name
         patterns:
@@ -27,7 +27,7 @@ updates:
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
   # Maintain dependencies for nuget
   - package-ecosystem: "nuget"
     registries:
@@ -35,7 +35,7 @@ updates:
       - "official-nuget"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
     ignore:
       - dependency-name: "NSwag.ApiDescription.Client"
     groups:
